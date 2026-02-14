@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dari Layar ke Hati 💕</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Grid Background -->
+    <div class="grid-bg"></div>
+
+    <!-- Particles -->
+    <div class="particles" id="particlesContainer"></div>
+
+    <div class="container">
+        <header>
+            <h1>Dari Layar<br>ke Hati</h1>
+            <p class="subtitle">Happy Valentine's Day 💕</p>
+        </header>
+
+        <!-- Connection Status -->
+        <div class="status-card">
+            <div class="status-header">
+                <div class="status-dot"></div>
+                <span class="status-text">Connected</span>
+            </div>
+
+            <div class="distance-display">
+                <div class="location-point">
+                    <div class="location-icon">📱</div>
+                    <div class="location-label">Kamu</div>
+                </div>
+
+                <div class="connection-line"></div>
+
+                <div class="location-point">
+                    <div class="location-icon">💻</div>
+                    <div class="location-label">Aku</div>
+                </div>
+            </div>
+
+            <div class="distance-info">
+                <div class="distance-number">102.9</div>
+                <div class="distance-label">Kilometer · Tapi Hati Kita Selalu Terhubung</div>
+            </div>
+        </div>
+
+        <!-- Stats -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon">💬</div>
+                <div class="stat-number">1000+</div>
+                <div class="stat-label">Pesan Chat</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">📞</div>
+                <div class="stat-number">100+</div>
+                <div class="stat-label">Video Calls</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">❤️</div>
+                <div class="stat-number">∞</div>
+                <div class="stat-label">Rasa Sayang</div>
+            </div>
+        </div>
+
+        <!-- Chat Memories -->
+        <div class="chat-section">
+            <h2 class="chat-title">💌 Chat Yang Tak Terlupakan</h2>
+            <div class="chat-container">
+                <div class="chat-bubble them">
+                    <div class="chat-sender">Kamu</div>
+                    <div class="chat-message">Hai! Gimana harimu? 😊</div>
+                    <div class="chat-time">Chat pertama kita</div>
+                </div>
+
+                <div class="chat-bubble">
+                    <div class="chat-sender">Aku</div>
+                    <div class="chat-message">Dari chat pertama itu, aku udah tau ada yang beda sama kamu ❤️</div>
+                    <div class="chat-time">Dan aku jatuh cinta</div>
+                </div>
+
+                <div class="chat-bubble them">
+                    <div class="chat-sender">Kamu</div>
+                    <div class="chat-message">Kapan kita bisa ketemu? Aku pengen liat senyummu secara langsung 🥺</div>
+                    <div class="chat-time">Pesan yang bikin kangen</div>
+                </div>
+
+                <div class="chat-bubble">
+                    <div class="chat-sender">Aku</div>
+                    <div class="chat-message">Setiap chat darimu bikin hariku lebih berarti. I love you so much 💕</div>
+                    <div class="chat-time">Hari ini dan selamanya</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Love Message -->
+        <div class="message-card">
+            <h2 class="message-title">Untuk Kamu, Cintaku</h2>
+            <p class="message-text">
+                Kita mungkin dimulai dari <span class="highlight">layar smartphone</span>, dari chat dan video call malam-malam yang nggak pernah terasa cukup.
+            </p>
+            <p class="message-text">
+                Jarak <span class="highlight">102.9 km</span> memang terasa jauh, tapi kamu tahu apa? Setiap notifikasi dari kamu bikin jantungku berdebar. Setiap voice note dari kamu jadi lagu favorit yang aku ulang terus.
+            </p>
+            <p class="message-text">
+                Aku bersyukur teknologi mempertemukan kita. Dari <span class="highlight">virtual</span> jadi <span class="highlight">nyata</span>, dari stranger jadi soulmate.
+            </p>
+            <p class="message-text" style="font-size: 1.4rem; margin-top: 30px; color: var(--cyber-pink); font-weight: 600;">
+                Meski kita 102.9 km terpisah, tapi kamu selalu di hatiku yang paling dalam 💖
+            </p>
+        </div>
+
+        <!-- CTA Button -->
+        <div class="cta-section">
+            <button class="neon-btn" onclick="revealSecret()">
+                🔓 Unlock Pesan Rahasia
+            </button>
+
+            <div class="secret-box" id="secretBox">
+                <div class="secret-content">
+                    <h3>Janjiku Untukmu</h3>
+                    <p>Terima kasih sudah memilih untuk mengenal aku lebih dalam, terima kasih sudah mau bertahan meski kita hanya bisa bertemu lewat layar.</p>
+                    <p>Aku janji akan selalu:</p>
+                    <p>📱 Reply chat-mu secepat mungkin, karena aku tau setiap detik tanpa kabar dari aku pasti bikin kamu khawatir</p>
+                    <p>🎥 Video call meski capek, karena lihat wajahmu adalah obat lelah terbaik</p>
+                    <p>🚗 Berusaha keras untuk menutup jarak 102.9 km ini sesering mungkin</p>
+                    <p>💕 Mencintaimu dengan sepenuh hati, tidak peduli kita terpisah layar atau jarak</p>
+                    <p style="font-size: 1.5rem; margin-top: 30px; font-weight: 600; color: var(--neon-blue);">
+                        Suatu hari nanti, kita nggak akan perlu lagi "good night" lewat chat. Kita akan bilang langsung sambil pelukan 🤗
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer>
+            <p class="footer-quote">"Jarak hanya angka, tapi cinta kita nyata"</p>
+            <p style="font-size: 1.1rem; color: rgba(255,255,255,0.7); margin: 20px 0;">
+                Dibuat dengan coding dan cinta<br>
+                Dari layar ku untuk layar mu 💌
+            </p>
+            <p class="signature">Forever Yours · With Love 💝</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+</html>
